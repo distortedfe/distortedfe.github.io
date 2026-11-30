@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://distortedfe.github.io/sitemap.xml
